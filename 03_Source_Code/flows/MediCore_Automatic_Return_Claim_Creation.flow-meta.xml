@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Return_Claim_Exists</name>
+        <label>Return Claim Exists?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>END_ELEMENT_5</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Claim_Exists</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Check_Existing_Return_Claim.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>END_ELEMENT_4</targetReference>
+            </connector>
+            <label>Claim Exists</label>
+        </rules>
+        <rules>
+            <name>No_Claim</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Check_Existing_Return_Claim.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Automatic_Return_Claim</targetReference>
+            </connector>
+            <label>No Claim</label>
+        </rules>
+    </decisions>
+    <description>Automatically creates return claims for eligible near-expiry medicine batches.</description>
+    <ends>
+        <name>END_ELEMENT_4</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_5</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_6</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <interviewLabel>MediCore – Automatic Return Claim Creation {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>MediCore – Automatic Return Claim Creation</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_Automatic_Return_Claim</name>
+        <label>Create Automatic Return Claim</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>END_ELEMENT_6</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Batch__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Claim_Date__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Claim_Description__c</field>
+            <value>
+                <stringValue>Automatic return claim generated for a batch approaching expiry.</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Claim_Quantity__c</field>
+            <value>
+                <elementReference>$Record.Free_Stock__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Claim_Status__c</field>
+            <value>
+                <stringValue>Draft</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Claim_Type__c</field>
+            <value>
+                <stringValue>Near Expiry</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Medicine__c</field>
+            <value>
+                <elementReference>$Record.Medicine__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Supplier__c</field>
+            <value>
+                <elementReference>$Record.Medicine__r.Manufacturer__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Warehouse__c</field>
+            <value>
+                <elementReference>$Record.Warehouse__c</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Return_Claim__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordLookups>
+        <name>Check_Existing_Return_Claim</name>
+        <label>Check Existing Return Claim</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Return_Claim_Exists</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Batch__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Return_Claim__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Existing_Return_Claim</targetReference>
+        </connector>
+        <filterFormula>AND(
+    OR(
+        ISPICKVAL({!$Record.Batch_Status__c}, &quot;Expired&quot;),
+        {!$Record.Days_Until_Expiry__c} &lt;= 30
+    ),
+    {!$Record.Free_Stock__c} &gt; 0
+)</filterFormula>
+        <object>Batch__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>
