@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Shipment_Delivery_Quantity_Limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>Delivered_Quantity__c + Returned_Quantity__c &gt; Total_Shipment_Quantity__c</errorConditionFormula>
+    <errorMessage>Delivered and Returned Quantities cannot exceed Total Shipment Quantity.</errorMessage>
+</ValidationRule>

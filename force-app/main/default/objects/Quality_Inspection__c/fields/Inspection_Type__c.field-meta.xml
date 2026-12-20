@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inspection_Type__c</fullName>
+    <label>Inspection Type</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Incoming Inspection</fullName>
+                <default>false</default>
+                <label>Incoming Inspection</label>
+            </value>
+            <value>
+                <fullName>Routine Quality Check</fullName>
+                <default>false</default>
+                <label>Routine Quality Check</label>
+            </value>
+            <value>
+                <fullName>Expiry Inspection</fullName>
+                <default>false</default>
+                <label>Expiry Inspection</label>
+            </value>
+            <value>
+                <fullName>Damage Inspection</fullName>
+                <default>false</default>
+                <label>Damage Inspection</label>
+            </value>
+            <value>
+                <fullName>Customer Return Inspection</fullName>
+                <default>false</default>
+                <label>Customer Return Inspection</label>
+            </value>
+            <value>
+                <fullName>Recall Inspection</fullName>
+                <default>false</default>
+                <label>Recall Inspection</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

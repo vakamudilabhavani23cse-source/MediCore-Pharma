@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Recovered_Amount_Limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>Recovered_Amount__c &gt; Approved_Amount__c</errorConditionFormula>
+    <errorDisplayField>Recovered_Amount__c</errorDisplayField>
+    <errorMessage>Recovered Amount cannot exceed Approved Amount.</errorMessage>
+</ValidationRule>

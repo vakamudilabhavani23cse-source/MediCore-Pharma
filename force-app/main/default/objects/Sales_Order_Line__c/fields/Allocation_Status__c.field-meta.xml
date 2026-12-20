@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Allocation_Status__c</fullName>
+    <label>Allocation Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Not Allocated</fullName>
+                <default>true</default>
+                <label>Not Allocated</label>
+            </value>
+            <value>
+                <fullName>Partially Allocated</fullName>
+                <default>false</default>
+                <label>Partially Allocated</label>
+            </value>
+            <value>
+                <fullName>Fully Allocated</fullName>
+                <default>false</default>
+                <label>Fully Allocated</label>
+            </value>
+            <value>
+                <fullName>Allocation Failed</fullName>
+                <default>false</default>
+                <label>Allocation Failed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Recall_Severity__c</fullName>
+    <label>Recall Severity</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Class I - Critical</fullName>
+                <default>false</default>
+                <label>Class I - Critical</label>
+            </value>
+            <value>
+                <fullName>Class II - Moderate</fullName>
+                <default>false</default>
+                <label>Class II - Moderate</label>
+            </value>
+            <value>
+                <fullName>Class III - Low</fullName>
+                <default>false</default>
+                <label>Class III - Low</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

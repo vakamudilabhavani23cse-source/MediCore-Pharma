@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approved_Claim_Quantity_Limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>Approved_Quantity__c &gt; Claim_Quantity__c</errorConditionFormula>
+    <errorDisplayField>Approved_Quantity__c</errorDisplayField>
+    <errorMessage>Approved Quantity cannot exceed Claim Quantity.</errorMessage>
+</ValidationRule>

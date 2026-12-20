@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Warehouse_Type__c</fullName>
+    <description>Classification of the pharmaceutical storage facility.</description>
+    <label>Warehouse Type</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Central Warehouse</fullName>
+                <default>false</default>
+                <label>Central Warehouse</label>
+            </value>
+            <value>
+                <fullName>Regional Warehouse</fullName>
+                <default>false</default>
+                <label>Regional Warehouse</label>
+            </value>
+            <value>
+                <fullName>Distribution Center</fullName>
+                <default>false</default>
+                <label>Distribution Center</label>
+            </value>
+            <value>
+                <fullName>Cold Storage Warehouse</fullName>
+                <default>false</default>
+                <label>Cold Storage Warehouse</label>
+            </value>
+            <value>
+                <fullName>Transit Warehouse</fullName>
+                <default>false</default>
+                <label>Transit Warehouse</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

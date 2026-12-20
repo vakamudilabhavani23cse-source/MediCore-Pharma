@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Positive_Allocation_Quantity</fullName>
+    <active>true</active>
+    <errorConditionFormula>Allocated_Quantity__c &lt;= 0</errorConditionFormula>
+    <errorDisplayField>Allocated_Quantity__c</errorDisplayField>
+    <errorMessage>Allocated Quantity must be greater than zero.</errorMessage>
+</ValidationRule>

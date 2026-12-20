@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inspection_Quantity_Limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>Accepted_Quantity__c + Rejected_Quantity__c &gt; Total_Received_Quantity__c</errorConditionFormula>
+    <errorMessage>Accepted and Rejected Quantities cannot exceed Total Received Quantity.</errorMessage>
+</ValidationRule>

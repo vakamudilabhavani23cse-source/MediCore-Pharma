@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inspection_Quantity_Limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>Passed_Quantity__c + Failed_Quantity__c &gt; Inspected_Quantity__c</errorConditionFormula>
+    <errorMessage>Passed and Failed Quantities cannot exceed Inspected Quantity.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,53 @@
+
+.batch-card {
+    padding: 16px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 1px solid #dddbda;
+    border-left: 5px solid #2e844a;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.safe-card {
+    border-left-color: #2e844a;
+}
+
+.near-expiry-card {
+    border-left-color: #e5a000;
+    background: #fffaf0;
+}
+
+.expired-card {
+    border-left-color: #ba0517;
+    background: #fff5f5;
+}
+
+.batch-details {
+    margin-top: 12px;
+    line-height: 1.9;
+}
+
+.safe {
+    color: #2e844a;
+    background: #e5f5e8;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.near-expiry {
+    color: #9a6700;
+    background: #fff1cc;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.expired {
+    color: #ba0517;
+    background: #fde7e7;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-weight: bold;
+}

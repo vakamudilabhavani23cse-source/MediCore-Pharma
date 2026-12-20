@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Allocation_Dispatch_Limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>Dispatched_Quantity__c &gt; Allocated_Quantity__c</errorConditionFormula>
+    <errorDisplayField>Dispatched_Quantity__c</errorDisplayField>
+    <errorMessage>Dispatched Quantity cannot exceed Allocated Quantity.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Shipping_Method__c</fullName>
+    <label>Shipping Method</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Road Transport</fullName>
+                <default>false</default>
+                <label>Road Transport</label>
+            </value>
+            <value>
+                <fullName>Air Transport</fullName>
+                <default>false</default>
+                <label>Air Transport</label>
+            </value>
+            <value>
+                <fullName>Rail Transport</fullName>
+                <default>false</default>
+                <label>Rail Transport</label>
+            </value>
+            <value>
+                <fullName>Refrigerated Transport</fullName>
+                <default>false</default>
+                <label>Refrigerated Transport</label>
+            </value>
+            <value>
+                <fullName>Courier</fullName>
+                <default>false</default>
+                <label>Courier</label>
+            </value>
+            <value>
+                <fullName>Company Vehicle</fullName>
+                <default>false</default>
+                <label>Company Vehicle</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Positive_Transaction_Quantity</fullName>
+    <active>true</active>
+    <errorConditionFormula>Transaction_Quantity__c &lt;= 0</errorConditionFormula>
+    <errorDisplayField>Transaction_Quantity__c</errorDisplayField>
+    <errorMessage>Transaction Quantity must be greater than zero.</errorMessage>
+</ValidationRule>

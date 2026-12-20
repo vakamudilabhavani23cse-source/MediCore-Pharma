@@ -1,0 +1,62 @@
+
+<template>
+    <lightning-card
+        title="MediCore Batch Expiry Timeline"
+        icon-name="standard:product">
+
+        <div class="slds-p-around_medium">
+
+            <template if:true={isLoading}>
+                <lightning-spinner
+                    alternative-text="Loading batches"
+                    size="medium">
+                </lightning-spinner>
+            </template>
+
+            <template if:true={hasError}>
+                <div class="slds-text-color_error">
+                    Unable to load batch information. Please refresh the page.
+                </div>
+            </template>
+
+            <template if:true={hasBatches}>
+                <template for:each={batches} for:item="batch">
+                    <div key={batch.id}
+                         class={batch.cardClass}
+                         >
+
+                        <div class="slds-grid slds-wrap slds-grid_align-spread">
+                            <h3 class="slds-text-heading_small">
+                                {batch.name}
+                            </h3>
+
+                            <span class={batch.statusClass}>
+                                {batch.risk}
+                            </span>
+                        </div>
+
+                        <div class="batch-details">
+                            <p><strong>Warehouse:</strong> {batch.warehouse}</p>
+                            <p><strong>Expiry Date:</strong> {batch.expiryDate}</p>
+                            <p><strong>Days Until Expiry:</strong> {batch.daysUntilExpiry}</p>
+                            <p><strong>Available Stock:</strong> {batch.availableQuantity}</p>
+                            <p><strong>Reserved Stock:</strong> {batch.reservedQuantity}</p>
+                        </div>
+
+                    </div>
+                </template>
+            </template>
+
+            <template if:false={isLoading}>
+                <template if:false={hasBatches}>
+                    <template if:false={hasError}>
+                        <p class="slds-text-color_weak">
+                            No batches available for this medicine.
+                        </p>
+                    </template>
+                </template>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

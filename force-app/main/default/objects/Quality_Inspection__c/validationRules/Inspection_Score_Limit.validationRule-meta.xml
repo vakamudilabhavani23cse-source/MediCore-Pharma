@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inspection_Score_Limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+    Inspection_Score__c &lt; 0,
+    Inspection_Score__c &gt; 100
+)</errorConditionFormula>
+    <errorDisplayField>Inspection_Score__c</errorDisplayField>
+    <errorMessage>Inspection Score must be between 0 and 100.</errorMessage>
+</ValidationRule>

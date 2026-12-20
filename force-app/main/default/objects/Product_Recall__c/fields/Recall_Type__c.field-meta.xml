@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Recall_Type__c</fullName>
+    <label>Recall Type</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Voluntary Recall</fullName>
+                <default>false</default>
+                <label>Voluntary Recall</label>
+            </value>
+            <value>
+                <fullName>Manufacturer Recall</fullName>
+                <default>false</default>
+                <label>Manufacturer Recall</label>
+            </value>
+            <value>
+                <fullName>Regulatory Recall</fullName>
+                <default>false</default>
+                <label>Regulatory Recall</label>
+            </value>
+            <value>
+                <fullName>Quality Defect Recall</fullName>
+                <default>false</default>
+                <label>Quality Defect Recall</label>
+            </value>
+            <value>
+                <fullName>Contamination Recall</fullName>
+                <default>false</default>
+                <label>Contamination Recall</label>
+            </value>
+            <value>
+                <fullName>Packaging Defect Recall</fullName>
+                <default>false</default>
+                <label>Packaging Defect Recall</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

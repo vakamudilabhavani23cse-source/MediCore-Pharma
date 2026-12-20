@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Recall_Deadline</fullName>
+    <active>true</active>
+    <errorConditionFormula>Recovery_Deadline__c &lt; Recall_Date__c</errorConditionFormula>
+    <errorDisplayField>Recovery_Deadline__c</errorDisplayField>
+    <errorMessage>Recovery Deadline cannot be earlier than Recall Date.</errorMessage>
+</ValidationRule>

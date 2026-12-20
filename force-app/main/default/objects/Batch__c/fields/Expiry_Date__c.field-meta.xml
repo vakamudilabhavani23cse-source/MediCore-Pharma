@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expiry_Date__c</fullName>
+    <description>The date on which the medicine batch expires. The system will use this date to monitor expiry risks, generate near-expiry alerts, prevent expired stock allocation, and support FEFO (First Expiry, First Out) inventory management.</description>
+    <inlineHelpText>Enter the expiry date printed on the medicine batch packaging.</inlineHelpText>
+    <label>Expiry Date</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

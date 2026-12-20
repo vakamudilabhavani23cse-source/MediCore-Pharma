@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Delivery_Overdue__c</fullName>
+    <formula>AND(
+    NOT(ISPICKVAL(Order_Status__c, &quot;Delivered&quot;)),
+    NOT(ISPICKVAL(Order_Status__c, &quot;Cancelled&quot;)),
+    Expected_Delivery_Date__c &lt; TODAY()
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Is Delivery Overdue</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

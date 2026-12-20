@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Transaction_Type__c</fullName>
+    <label>Transaction Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Stock Receipt</fullName>
+                <default>false</default>
+                <label>Stock Receipt</label>
+            </value>
+            <value>
+                <fullName>Stock Allocation</fullName>
+                <default>false</default>
+                <label>Stock Allocation</label>
+            </value>
+            <value>
+                <fullName>Stock Dispatch</fullName>
+                <default>false</default>
+                <label>Stock Dispatch</label>
+            </value>
+            <value>
+                <fullName>Stock Return</fullName>
+                <default>false</default>
+                <label>Stock Return</label>
+            </value>
+            <value>
+                <fullName>Transfer In</fullName>
+                <default>false</default>
+                <label>Transfer In</label>
+            </value>
+            <value>
+                <fullName>Transfer Out</fullName>
+                <default>false</default>
+                <label>Transfer Out</label>
+            </value>
+            <value>
+                <fullName>Stock Adjustment</fullName>
+                <default>false</default>
+                <label>Stock Adjustment</label>
+            </value>
+            <value>
+                <fullName>Expiry Write-Off</fullName>
+                <default>false</default>
+                <label>Expiry Write-Off</label>
+            </value>
+            <value>
+                <fullName>Damage Write-Off</fullName>
+                <default>false</default>
+                <label>Damage Write-Off</label>
+            </value>
+            <value>
+                <fullName>Recall Hold</fullName>
+                <default>false</default>
+                <label>Recall Hold</label>
+            </value>
+            <value>
+                <fullName>Release from Hold</fullName>
+                <default>false</default>
+                <label>Release from Hold</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

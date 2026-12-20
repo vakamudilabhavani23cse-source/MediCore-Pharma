@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Batch_Status__c</fullName>
+    <description>Indicates the current operational status of a medicine batch. Used to control stock availability, quality checks, expiry handling, order allocation, and product recall operations.</description>
+    <inlineHelpText>Select the current status of this medicine batch.</inlineHelpText>
+    <label>Batch Status</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Under Review</fullName>
+                <default>true</default>
+                <label>Under Review</label>
+            </value>
+            <value>
+                <fullName>Available</fullName>
+                <default>false</default>
+                <label>Available</label>
+            </value>
+            <value>
+                <fullName>Reserved</fullName>
+                <default>false</default>
+                <label>Reserved</label>
+            </value>
+            <value>
+                <fullName>Quarantined</fullName>
+                <default>false</default>
+                <label>Quarantined</label>
+            </value>
+            <value>
+                <fullName>Expired</fullName>
+                <default>false</default>
+                <label>Expired</label>
+            </value>
+            <value>
+                <fullName>Recalled</fullName>
+                <default>false</default>
+                <label>Recalled</label>
+            </value>
+            <value>
+                <fullName>Depleted</fullName>
+                <default>false</default>
+                <label>Depleted</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
